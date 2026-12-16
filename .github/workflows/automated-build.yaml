@@ -61,7 +61,7 @@ jobs:
           push: true
           tags: |
             ghcr.io/nirisoalala/dockercoins/${{ matrix.component }}:v0.1
-            dockercoins/${{ matrix.component }}:v0.1
+            nirisoalala/dockercoins/${{ matrix.component }}:v0.1
 
       #-
       #  uses: docker/build-push-action@v5
